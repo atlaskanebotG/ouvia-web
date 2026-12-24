@@ -1,0 +1,16 @@
+# OUVIA Web
+
+> OUVIA Web builds websites and sets up local visibility for local businesses: a fast website the business owns, a tuned Google Business Profile, matching listings on Apple Maps, Bing and Yelp, and a review routine that follows the rules.
+
+## Offer
+- Local Visibility Package: $750 one-time. Includes a website you own with an Owner Editor, a Google Business Profile tune-up, an Apple Maps, Bing and Yelp listing check, a review kit with reply templates, and a 30-day before and after report.
+- Care Plan (optional): $99 per month. Monthly updates to hours, menu or services, prices and photos; drafted replies to new reviews for the owner to approve; monthly visibility report. Cancel anytime.
+- How to start: email ouviawebhq@outlook.com to request a free preview. The site is built as a private preview, and the business reviews it before paying.
+- Ownership: the business's domain, files and logins stay in its name.
+
+## Limits stated by OUVIA Web
+- No promise of a #1 spot or any specific ranking. Google says local results are mainly based on relevance, distance and popularity.
+- No bought, fake, filtered or incentivized reviews.
+
+## Pages
+- [OUVIA Web offer page](https://atlaskanebotg.github.io/ouvia-web/): package contents, pricing, how it works, demos.
