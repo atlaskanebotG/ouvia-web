@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Owner Editor — Alder &amp; Grain Barbershop</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%231b3a31%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2718%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23f3ead7%27 font-family=%27Arial Narrow,sans-serif%27%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="helper.css">
+</head>
+<body class="biz-barber" data-depth="" data-durations data-tag-label="Tags" data-fields="name,announcement,headline,tagline,phoneDisplay,phoneE164,address,reservations,kids">
+  <header class="topbar solid"><a class="wordmark wm-top-bar" href="index.html" aria-label="Alder &amp; Grain Barbershop"><span class="wm-top" aria-hidden="true">Alder <span class="wm-amp">&amp;</span> Grain</span><span class="wm-bot" aria-hidden="true">Barbershop</span></a><span class="editor-label">Owner Editor</span><a class="btn btn-call" href="index.html">Back to site</a></header>
+  <main class="wrap editor-grid">
+    <section class="editor-form" aria-label="Site settings">
+      <h2>Edit your site content</h2>
+      <div class="field"><label for="f-name">Business name</label><input id="f-name" type="text"></div>
+      <div class="field"><label for="f-announcement">Top announcement / specials banner</label><input id="f-announcement" type="text"></div>
+      <div class="field"><label for="f-headline">Search headline (what you do and where)</label><input id="f-headline" type="text"></div>
+      <div class="field"><label for="f-tagline">Short summary</label><textarea id="f-tagline" rows="3"></textarea></div>
+      <div class="field"><label for="f-phoneDisplay">Phone (display)</label><input id="f-phoneDisplay" type="text"></div>
+      <div class="field"><label for="f-phoneE164">Phone (for tap-to-call, e.g. +1555...)</label><input id="f-phoneE164" type="text"></div>
+      <div class="field"><label for="f-address">Address (write it exactly as on your Google listing)</label><input id="f-address" type="text"></div>
+            <div class="field"><label for="f-reservations">Walk-ins &amp; booking</label><input id="f-reservations" type="text"></div>
+      
+      
+      <div class="field"><label for="f-kids">Kids cuts</label><input id="f-kids" type="text"></div>
+      <h2>Hours</h2>
+      <div id="hours-fields"></div>
+      <h2>Services: names, prices, durations, descriptions</h2>
+      <div id="menu-fields"></div>
+      <button class="btn btn-call" id="btn-download" type="button">Download updated site-config.json</button>
+    </section>
+    <aside class="preview-box">
+      <h2>Live site-config.json preview</h2>
+      <p class="section-sub">Download and replace site-config.json in your site folder. The page, hours table and Ask us helper all read this one file.</p>
+      <pre class="preview-pre" id="json-preview"></pre>
+    </aside>
+  </main>
+  <script src="edit.js" defer></script>
+</body>
+</html>

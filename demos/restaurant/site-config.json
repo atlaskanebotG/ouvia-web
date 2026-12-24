@@ -1,0 +1,180 @@
+{
+  "demoNotice": "Unofficial demo by OUVIA Web. Sample content.",
+  "name": "Osteria Solis",
+  "announcement": "",
+  "locationLabel": "Oak Park, IL",
+  "headline": "Handmade pasta and wood-fired dinner in Oak Park",
+  "tagline": "Pasta rolled in-house every afternoon, a wood-fired oven, and a short list of Italian wines.",
+  "phoneDisplay": "(555) 014-8200",
+  "phoneE164": "+15550148200",
+  "address": "412 W Lake St, Suite 100, Oak Park, IL 60302",
+  "todayHours": "Tue–Sun from 4:30 PM",
+  "email": "ouviawebhq@outlook.com",
+  "timezone": "America/Chicago",
+  "hours": {
+    "mon": null,
+    "tue": [
+      [
+        "16:30",
+        "21:30"
+      ]
+    ],
+    "wed": [
+      [
+        "16:30",
+        "21:30"
+      ]
+    ],
+    "thu": [
+      [
+        "16:30",
+        "21:30"
+      ]
+    ],
+    "fri": [
+      [
+        "16:30",
+        "22:30"
+      ]
+    ],
+    "sat": [
+      [
+        "16:30",
+        "22:30"
+      ]
+    ],
+    "sun": [
+      [
+        "16:00",
+        "21:00"
+      ]
+    ]
+  },
+  "hoursDisplay": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday – Thursday",
+      "4:30 PM – 9:30 PM"
+    ],
+    [
+      "Friday – Saturday",
+      "4:30 PM – 10:30 PM"
+    ],
+    [
+      "Sunday",
+      "4:00 PM – 9:00 PM"
+    ]
+  ],
+  "directionsUrl": "https://www.openstreetmap.org/search?query=412%20W%20Lake%20St%2C%20Oak%20Park%2C%20IL%2060302",
+  "reservations": "Walk-ins are welcome. For parties of 6 or more, call ahead to reserve.",
+  "parking": "Free street parking on Lake Street after 6 PM, plus the municipal lot one block south on Euclid Avenue.",
+  "takeout": "Takeout orders are taken by phone during dinner service.",
+  "privateDining": "Private dining and group dinners for 12 to 40 guests. Call to check dates.",
+  "dietaryNote": "Dietary and allergen details are confirmed by the kitchen only.",
+  "menu": [
+    {
+      "section": "Antipasti",
+      "items": [
+        {
+          "name": "Burrata e Pomodori",
+          "price": "$16",
+          "desc": "Creamy burrata, marinated cherry tomatoes, basil oil, grilled bread.",
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "name": "Polpette della Nonna",
+          "price": "$14",
+          "desc": "Beef and pork meatballs, slow-cooked tomato sauce, pecorino.",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "section": "Primi & handmade pasta",
+      "items": [
+        {
+          "name": "Tagliatelle al Ragù",
+          "price": "$24",
+          "desc": "Slow-braised beef and pork shoulder, hand-cut egg pasta, aged Parmigiano.",
+          "tags": []
+        },
+        {
+          "name": "Cacio e Pepe",
+          "price": "$21",
+          "desc": "Tonnarelli pasta, cracked black pepper, Pecorino Romano.",
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "name": "Ricotta Gnudi",
+          "price": "$22",
+          "desc": "House sheep's milk ricotta dumplings, brown butter, crisp sage.",
+          "tags": [
+            "vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Secondi & wood-fired",
+      "items": [
+        {
+          "name": "Margherita from the Wood Oven",
+          "price": "$18",
+          "desc": "San Marzano tomato, fior di latte, basil, olive oil.",
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "name": "Roasted Half Chicken",
+          "price": "$28",
+          "desc": "Rosemary-lemon jus, charred broccolini, roasted Yukon potatoes.",
+          "tags": [
+            "gluten-free"
+          ]
+        },
+        {
+          "name": "Grilled Branzino",
+          "price": "$34",
+          "desc": "Whole Mediterranean sea bass, capers, lemon, shaved fennel salad.",
+          "tags": [
+            "gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Dolci",
+      "items": [
+        {
+          "name": "Tiramisù della Casa",
+          "price": "$11",
+          "desc": "Espresso-soaked ladyfingers, mascarpone cream, bitter cocoa.",
+          "tags": [
+            "vegetarian"
+          ]
+        }
+      ]
+    }
+  ],
+  "helper": {
+    "aiEndpoint": "",
+    "chips": [
+      "Open now?",
+      "Hours",
+      "Menu",
+      "Vegetarian options",
+      "Directions",
+      "Parking",
+      "Reservations"
+    ],
+    "subtitle": "Hours, menu, directions"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "demoNotice": "Unofficial demo by OUVIA Web. Sample content.",
+  "name": "Alder & Grain Barbershop",
+  "announcement": "",
+  "locationLabel": "Naperville, IL",
+  "headline": "Skin fades, scissor cuts and hot towel shaves in Naperville",
+  "tagline": "Walk-in and appointment barbering on Jefferson Avenue.",
+  "phoneDisplay": "(555) 019-4410",
+  "phoneE164": "+15550194410",
+  "address": "218 W Jefferson Ave, Suite 200, Naperville, IL 60540",
+  "email": "ouviawebhq@outlook.com",
+  "timezone": "America/Chicago",
+  "hours": {
+    "mon": null,
+    "tue": [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    "wed": [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    "thu": [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    "fri": [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    "sat": [
+      [
+        "08:30",
+        "18:00"
+      ]
+    ],
+    "sun": [
+      [
+        "10:00",
+        "16:00"
+      ]
+    ]
+  },
+  "directionsUrl": "https://www.openstreetmap.org/search?query=218%20W%20Jefferson%20Ave%2C%20Naperville%2C%20IL%2060540",
+  "reservations": "Walk-ins are welcome. To book a time, call the shop.",
+  "bookingUrl": "tel:+15550194410",
+  "bookingLabel": "Call to book",
+  "parking": "",
+  "kids": "Kids' cuts are welcome. Call the shop to ask about timing.",
+  "menu": [
+    {
+      "section": "Haircuts & fades",
+      "items": [
+        {
+          "name": "Skin Fade / Taper",
+          "price": "$45",
+          "duration": "45 min",
+          "desc": "Zero-gap skin fade or classic taper, scissor work on top, straight-razor neck finish.",
+          "tags": []
+        },
+        {
+          "name": "Classic Scissor Cut",
+          "price": "$42",
+          "duration": "40 min",
+          "desc": "Full scissor cut shaped to how your hair grows, hot lather neck shave.",
+          "tags": []
+        },
+        {
+          "name": "Buzz Cut & Lineup",
+          "price": "$28",
+          "duration": "25 min",
+          "desc": "Single guard all over with a clean taper around the ears and nape.",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "section": "Beard & shaves",
+      "items": [
+        {
+          "name": "Beard Trim & Razor Lineup",
+          "price": "$25",
+          "duration": "25 min",
+          "desc": "Clipper sculpting, cheek and neck straight-razor detail, warm towel.",
+          "tags": []
+        },
+        {
+          "name": "Traditional Hot Towel Shave",
+          "price": "$45",
+          "duration": "40 min",
+          "desc": "Two-pass straight-razor shave with hot towels and a cold-towel finish.",
+          "tags": []
+        },
+        {
+          "name": "Cut + Beard Combo",
+          "price": "$65",
+          "duration": "65 min",
+          "desc": "Haircut or skin fade with a sculpted beard trim and razor finish.",
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "helper": {
+    "aiEndpoint": "",
+    "chips": [
+      "Open now?",
+      "Hours",
+      "Services",
+      "How much is a skin fade?",
+      "Walk-ins?",
+      "Directions",
+      "Book"
+    ],
+    "subtitle": "Hours, services, prices, booking",
+    "placeholder": "Ask about hours, prices, booking…",
+    "footnote": "Answers come from this shop's own info. For anything else, call.",
+    "intro": "Hi! Ask me about hours, services, prices, walk-ins, booking or directions.",
+    "greeting": "Hi! I can answer questions about hours, services, prices, walk-ins, booking and directions.",
+    "emptyPrompt": "Ask about hours, services, prices, walk-ins, booking or directions.",
+    "staff": "the shop",
+    "listNoun": "service list",
+    "itemNounPlural": "services",
+    "itemNounPluralCap": "Services",
+    "listWords": "services?|menu|cuts?|haircuts?|offer|price list|what do you do",
+    "listTitle": "Services and prices",
+    "listFollowUp": "Ask about any service for details.",
+    "priceListTitle": "Service prices",
+    "listLinkLabel": "See services",
+    "listAnchor": "services",
+    "bookOnItems": true,
+    "medicalRefusal": "I can't give advice on skin, scalp or medical questions. Please call the shop and ask a barber directly at (555) 019-4410.",
+    "sectionAliases": {
+      "fade": "haircuts",
+      "fades": "haircuts",
+      "haircut": "haircuts",
+      "haircuts": "haircuts",
+      "cuts": "haircuts",
+      "beard": "beard",
+      "shave": "beard",
+      "shaves": "beard"
+    },
+    "topics": [
+      {
+        "match": "kids?|children|child|son",
+        "field": "kids",
+        "call": true
+      }
+    ]
+  }
+}
