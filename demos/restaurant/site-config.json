@@ -1,165 +1,228 @@
 {
-  "demoNotice": "Unofficial demo by OUVIA Web. Sample content.",
-  "name": "Osteria Solis",
+  "previewNotice": "Concept preview by OUVIA Web. Not affiliated with Made in Italy Trattoria. Photos belong to Made in Italy Trattoria.",
+  "name": "Made in Italy Trattoria",
   "announcement": "",
-  "locationLabel": "Oak Park, IL",
-  "headline": "Handmade pasta and wood-fired dinner in Oak Park",
-  "tagline": "Pasta rolled in-house every afternoon, a wood-fired oven, and a short list of Italian wines.",
-  "phoneDisplay": "(555) 014-8200",
-  "phoneE164": "+15550148200",
-  "address": "412 W Lake St, Suite 100, Oak Park, IL 60302",
-  "todayHours": "Tue–Sun from 4:30 PM",
-  "email": "ouviawebhq@outlook.com",
+  "locationLabel": "Glen Ellyn, IL",
+  "headline": "Authentic Italian restaurant in Glen Ellyn, IL",
+  "tagline": "Family-owned and operated. Italian pasta dishes, imported Italian ingredients, fresh seafood, traditional Italian family recipes, catering and private dining.",
+  "phoneDisplay": "(630) 469-4146",
+  "phoneE164": "+16304694146",
+  "address": "476 Forest Ave, Glen Ellyn, IL 60137",
   "timezone": "America/Chicago",
   "hours": {
-    "mon": null,
+    "mon": [
+      [
+        "15:00",
+        "21:00"
+      ]
+    ],
     "tue": [
       [
-        "16:30",
-        "21:30"
+        "15:00",
+        "21:00"
       ]
     ],
     "wed": [
       [
-        "16:30",
-        "21:30"
+        "15:00",
+        "21:00"
       ]
     ],
     "thu": [
       [
-        "16:30",
-        "21:30"
+        "15:00",
+        "21:00"
       ]
     ],
     "fri": [
       [
-        "16:30",
-        "22:30"
+        "15:00",
+        "22:00"
       ]
     ],
     "sat": [
       [
-        "16:30",
-        "22:30"
+        "15:00",
+        "22:00"
       ]
     ],
     "sun": [
       [
-        "16:00",
+        "15:00",
         "21:00"
       ]
     ]
   },
   "hoursDisplay": [
     [
-      "Monday",
-      "Closed"
-    ],
-    [
-      "Tuesday – Thursday",
-      "4:30 PM – 9:30 PM"
+      "Sunday – Thursday",
+      "3:00 PM – 9:00 PM"
     ],
     [
       "Friday – Saturday",
-      "4:30 PM – 10:30 PM"
-    ],
-    [
-      "Sunday",
-      "4:00 PM – 9:00 PM"
+      "3:00 PM – 10:00 PM"
     ]
   ],
-  "directionsUrl": "https://www.openstreetmap.org/search?query=412%20W%20Lake%20St%2C%20Oak%20Park%2C%20IL%2060302",
-  "reservations": "Walk-ins are welcome. For parties of 6 or more, call ahead to reserve.",
-  "parking": "Free street parking on Lake Street after 6 PM, plus the municipal lot one block south on Euclid Avenue.",
-  "takeout": "Takeout orders are taken by phone during dinner service.",
-  "privateDining": "Private dining and group dinners for 12 to 40 guests. Call to check dates.",
-  "dietaryNote": "Dietary and allergen details are confirmed by the kitchen only.",
+  "directionsUrl": "https://www.openstreetmap.org/search?query=476%20Forest%20Ave%2C%20Glen%20Ellyn%2C%20IL%2060137",
+  "reservations": "",
+  "parking": "",
+  "takeout": "Order pickup or delivery online through our website.",
+  "privateDining": "Catering and private events in our private Speakeasy dining room. Catering: Sunday to Saturday, 11 AM to 6 PM. Events: Sunday to Saturday, 11 AM to 10 PM.",
   "menu": [
     {
       "section": "Antipasti",
       "items": [
         {
-          "name": "Burrata e Pomodori",
-          "price": "$16",
-          "desc": "Creamy burrata, marinated cherry tomatoes, basil oil, grilled bread.",
-          "tags": [
-            "vegetarian"
-          ]
-        },
-        {
-          "name": "Polpette della Nonna",
-          "price": "$14",
-          "desc": "Beef and pork meatballs, slow-cooked tomato sauce, pecorino.",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "section": "Primi & handmade pasta",
-      "items": [
-        {
-          "name": "Tagliatelle al Ragù",
-          "price": "$24",
-          "desc": "Slow-braised beef and pork shoulder, hand-cut egg pasta, aged Parmigiano.",
-          "tags": []
-        },
-        {
-          "name": "Cacio e Pepe",
-          "price": "$21",
-          "desc": "Tonnarelli pasta, cracked black pepper, Pecorino Romano.",
-          "tags": [
-            "vegetarian"
-          ]
-        },
-        {
-          "name": "Ricotta Gnudi",
+          "name": "Buffalo Mozz, Prosciutto e Arugula",
           "price": "$22",
-          "desc": "House sheep's milk ricotta dumplings, brown butter, crisp sage.",
-          "tags": [
-            "vegetarian"
-          ]
+          "desc": "Prosciutto, imported buffalo mozz, arugula, cherry tomato, Castelvetrano olives.",
+          "tags": []
+        },
+        {
+          "name": "Crocchette Napoletane",
+          "price": "$13",
+          "desc": "Potato croquettes with salami Napoli and Provola di Agerola.",
+          "tags": []
+        },
+        {
+          "name": "Tuscan Sheep Milk Ricotta Bruschetta",
+          "price": "$17",
+          "desc": "Toasted sourdough from Buttercrumb Bakery topped with imported sheep milk ricotta, pomodoraccio tomato, hot honey and toasted earthnuts.",
+          "tags": []
+        },
+        {
+          "name": "Gennaro's Crab Cakes",
+          "price": "$26",
+          "desc": "2 4oz jumbo lump crab cakes with house mayo, Old Bay, green onion and house emulsified Dijon aioli.",
+          "tags": []
+        },
+        {
+          "name": "Calamari",
+          "price": "$19",
+          "desc": "Fried or grilled, served with fresh lemon wedges.",
+          "tags": []
         }
       ]
     },
     {
-      "section": "Secondi & wood-fired",
+      "section": "Pasta",
       "items": [
         {
-          "name": "Margherita from the Wood Oven",
-          "price": "$18",
-          "desc": "San Marzano tomato, fior di latte, basil, olive oil.",
-          "tags": [
-            "vegetarian"
-          ]
+          "name": "Pasta e Patate e Provola",
+          "price": "$29",
+          "desc": "A Neapolitan tradition: shell pasta in potato sauce, with pancetta, mirepoix and Provola di Agerola.",
+          "tags": []
         },
         {
-          "name": "Roasted Half Chicken",
-          "price": "$28",
-          "desc": "Rosemary-lemon jus, charred broccolini, roasted Yukon potatoes.",
-          "tags": [
-            "gluten-free"
-          ]
-        },
-        {
-          "name": "Grilled Branzino",
+          "name": "Short Rib Cappellacci",
           "price": "$34",
-          "desc": "Whole Mediterranean sea bass, capers, lemon, shaved fennel salad.",
-          "tags": [
-            "gluten-free"
-          ]
+          "desc": "Hand-folded ravioli pasta filled with tender, slow-braised short rib, served in a savory Marsala mushroom cream sauce.",
+          "tags": []
+        },
+        {
+          "name": "Lobster Carbonara Ravioli",
+          "price": "$39",
+          "desc": "Lobster filled ravioli w/ peas, sweet corn, pancetta, light cream and 2 year Parm Reggiano.",
+          "tags": []
+        },
+        {
+          "name": "Gnocchi",
+          "price": "$23",
+          "desc": "Nonno's homemade potato gnocchi served in our house-made San Marzano tomato sauce.",
+          "tags": []
+        },
+        {
+          "name": "Sunday Sauce Gennarini",
+          "price": "$36",
+          "desc": "Mafaldine ribbon pasta, in Sunday sauce w/ crushed meatballs, sausage, provola and topped with Tuscan sheep milk ricotta.",
+          "tags": []
+        },
+        {
+          "name": "Linguine Vongole",
+          "price": "$30",
+          "desc": "Linguine pasta w/ Taylor's Manila clams, garlic, 1923 olive oil, chili and fresh parsley.",
+          "tags": []
         }
       ]
     },
     {
-      "section": "Dolci",
+      "section": "Pizza (12\" & 16\")",
       "items": [
         {
-          "name": "Tiramisù della Casa",
-          "price": "$11",
-          "desc": "Espresso-soaked ladyfingers, mascarpone cream, bitter cocoa.",
-          "tags": [
-            "vegetarian"
-          ]
+          "name": "Margherita",
+          "price": "$18 / $30",
+          "desc": "Ciao tomato, fior di latte fresh mozz, Pecorino Romano Riserva, 1923 oil, basil.",
+          "tags": []
+        },
+        {
+          "name": "La Bufalina",
+          "price": "$24 / $38",
+          "desc": "Mozzarella di bufala, pomodoraccio, ciao tomato, basil, pecorino.",
+          "tags": []
+        },
+        {
+          "name": "Pepperoni & Ricotta + Hot Honey",
+          "price": "$19 / $32",
+          "desc": "Sliced pepperoni w/ ricotta cheese and hot honey drizzled on top.",
+          "tags": []
+        },
+        {
+          "name": "Chicago Style",
+          "price": "$20 / $32",
+          "desc": "Ciao tomato, fresh mozz and East Coast mozz blend, sausage, roast beef and Chicago Johnny's hot giardiniera.",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "section": "Main entrées",
+      "items": [
+        {
+          "name": "Eggplant Parmigiana",
+          "price": "$28",
+          "desc": "Egg-battered eggplant, pan fried and baked with San Marzano tomatoes, mozzarella and Parm Reggiano; served over gnocchi.",
+          "tags": []
+        },
+        {
+          "name": "Chicken Marsala",
+          "price": "$33",
+          "desc": "Pan-seared chicken w/ mushrooms, onions, Marsala wine sauce w/ side cheese ravioli.",
+          "tags": []
+        },
+        {
+          "name": "Scallops Oreganata",
+          "price": "$42",
+          "desc": "Day boat scallop chunks in cast iron with oregano lemon wine sauce baked with provola, Parm Reggiano and Italian seasoned breadcrumbs. Served with Vesuvio potatoes.",
+          "tags": []
+        },
+        {
+          "name": "Veal Parmigiana",
+          "price": "$36",
+          "desc": "Pan seared veal w/ tomato sauce, parm, mozzarella and side of pasta.",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "section": "Dessert",
+      "items": [
+        {
+          "name": "Tiramisu (in-house)",
+          "price": "$9",
+          "desc": "Homemade by Nonna.",
+          "tags": []
+        },
+        {
+          "name": "Limoncello Mascarpone Cake Slice",
+          "price": "$9",
+          "desc": "",
+          "tags": []
+        },
+        {
+          "name": "Cannoli",
+          "price": "$7",
+          "desc": "",
+          "tags": []
         }
       ]
     }
@@ -170,10 +233,8 @@
       "Open now?",
       "Hours",
       "Menu",
-      "Vegetarian options",
       "Directions",
-      "Parking",
-      "Reservations"
+      "Takeout"
     ],
     "subtitle": "Hours, menu, directions"
   }

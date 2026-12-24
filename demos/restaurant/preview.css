@@ -1,0 +1,13 @@
+:root{
+  --red:#6e1f2a; --red-deep:#4f141d; --cream:#f7f0e4; --cream-2:#efe4d2; --ink:#221a17; --ink-soft:#54443c;
+  --green:#24382c;
+  --gh-launch-bg:#24382c; --gh-launch-fg:#f7f0e4; --gh-bg:#f7f0e4; --gh-fg:#221a17; --gh-line:#dccdb6;
+  --gh-head-bg:#6e1f2a; --gh-head-fg:#f7f0e4; --gh-bot-bg:#efe4d2; --gh-user-bg:#24382c; --gh-user-fg:#f7f0e4;
+  --gh-input-bg:#fffdf8; --gh-muted:#54443c; --gh-focus:#6e1f2a;
+}
+.hero-photo img{object-position:60% 50%}
+.menu-note{margin:10px 0 28px;color:var(--ink-soft);font-size:15px;max-width:60ch}
+.wmh-bot{font-size:clamp(96px,14vw,220px)}
+.preview .strip figcaption{background:rgba(20,16,14,.72)}
+.preview .hours td{border-bottom-color:#dccdb6}
+@media (max-width:599px){.wmh-bot{font-size:clamp(84px,27vw,130px)}}

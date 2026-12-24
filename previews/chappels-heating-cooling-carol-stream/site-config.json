@@ -1,0 +1,77 @@
+{
+  "previewNotice": "Concept preview by OUVIA Web. Not affiliated with Chappel's Heating, Cooling & Home Performance. Photos belong to Chappel's Heating, Cooling & Home Performance.",
+  "name": "Chappel's Heating, Cooling & Home Performance",
+  "announcement": "",
+  "locationLabel": "Carol Stream, IL",
+  "headline": "Heating, cooling and home performance in DuPage County",
+  "tagline": "Chappel's Heating and Cooling is a full service heating, cooling and ventilation company, family owned and operated since 1985.",
+  "phoneDisplay": "(630) 668-3466",
+  "phoneE164": "+16306683466",
+  "address": "470 Mission Street, Suite 12, Carol Stream, IL 60188",
+  "email": "questions@chappels.com",
+  "timezone": "America/Chicago",
+  "directionsUrl": "https://www.openstreetmap.org/search?query=470%20Mission%20Street%2C%20Suite%2012%2C%20Carol%20Stream%2C%20IL%2060188",
+  "hoursNote": "Office hours are not published on chappels.com.",
+  "menu": [
+    {
+      "section": "Heating",
+      "items": [
+        {
+          "name": "Heating repair",
+          "price": "",
+          "desc": "Furnaces, heat pumps and boilers. Factory certified technicians diagnose the problem and lay out repair options and costs."
+        },
+        {
+          "name": "Furnace and boiler replacement",
+          "price": "",
+          "desc": "New systems designed within your budget and sized properly. Technicians are trained on Trane, American Standard, Mitsubishi and other major manufacturers."
+        },
+        {
+          "name": "Furnace maintenance",
+          "price": "",
+          "desc": "Seasonal clean and check: burners, heat exchanger, safety controls, flue pipe and an ambient CO reading."
+        }
+      ]
+    },
+    {
+      "section": "Cooling",
+      "items": [
+        {
+          "name": "Cooling repair",
+          "price": "",
+          "desc": "Air conditioning, heat pumps and ductless units."
+        },
+        {
+          "name": "Cooling installation",
+          "price": "",
+          "desc": "Replacement systems installed and running quickly, sized to fit your home."
+        },
+        {
+          "name": "Air conditioner maintenance",
+          "price": "",
+          "desc": "Clean and inspect the condenser, check refrigerant charge, capacitors, contactors and the condensate drain."
+        }
+      ]
+    },
+    {
+      "section": "Home performance",
+      "items": [
+        {
+          "name": "Whole House Diagnostic",
+          "price": "",
+          "desc": "A Comfort Consultant evaluates your equipment, insulation and air leakage, including a blower door test, and gives you a personalized plan."
+        },
+        {
+          "name": "Indoor air quality",
+          "price": "",
+          "desc": "Filtration, purification and humidity control checked as part of the whole-house approach."
+        },
+        {
+          "name": "Ventilation and home performance",
+          "price": "",
+          "desc": "Air sealing, insulation and ductwork, tested with pressure diagnostics, infrared imaging and combustion analysis."
+        }
+      ]
+    }
+  ]
+}
